@@ -8,7 +8,7 @@
 ---
 
 ## 🚀 Sobre mí
-Soy **Tecnólogo en Análisis y Desarrollo de Sistemas de Información** con más de **2 años de experiencia** construyendo y optimizando sitios web en **WordPress + Elementor** y **automatizando procesos** para maximizar la eficiencia de negocios.  
+Soy **Tecnólogo en Análisis y Desarrollo de Sistemas de Información** con más de **3 años de experiencia** construyendo y optimizando sitios web en **WordPress + Elementor** y **automatizando procesos** para maximizar la eficiencia de negocios.  
 Mi misión: **Entregar soluciones web rápidas, escalables y que aumenten ingresos, no solo páginas bonitas**.
 
 🔹 **+40%** tráfico orgánico con SEO optimizado  
